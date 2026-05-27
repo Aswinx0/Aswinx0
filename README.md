@@ -7,7 +7,7 @@ I'm a passionate and creative software developer who enjoys building reliable an
 - Web & Mobile Technologies : HTML, CSS, JavaScript, React.js, AngularJS, REST API.
 - Backend & Frameworks: Spring Boot, Firebase.
 - AI / Machine Learning Frameworks: TensorFlow.
-- Cloud & DevOps: Microsoft Azure.
+- Cloud & DevOps: AWS.
 - Databases : MySQL.
 - Core : Data Structures and Algorithms, OOPS, DBMS.
 - Tools : Git, GitHub, VS code, Power BI, Excel.
