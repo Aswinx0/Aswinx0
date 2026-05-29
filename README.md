@@ -3,7 +3,7 @@ I'm a passionate and creative software developer who enjoys building reliable an
 
 ## 🛠️ Technologies and Tools
 
-- Programming Languages : C, C++, SQL, Python.
+- Programming Languages : C, C++, SQL, Python, Java.
 - Web & Mobile Technologies : HTML, CSS, JavaScript, React.js, AngularJS, REST API.
 - Backend & Frameworks: Spring Boot, Firebase.
 - AI / Machine Learning Frameworks: TensorFlow.
