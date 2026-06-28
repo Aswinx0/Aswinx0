@@ -6,7 +6,7 @@ I'm a passionate and creative software developer who enjoys building reliable an
 - Programming Languages : C, C++, SQL, Python, Java.
 - Web & Mobile Technologies : HTML, CSS, JavaScript, React.js, AngularJS, REST API.
 - Backend & Frameworks: Spring Boot, Firebase.
-- AI / Machine Learning Frameworks: TensorFlow.
+- AI / Machine Learning Frameworks: TensorFlow, LLMs, RAG.
 - Cloud & DevOps: AWS.
 - Databases : MySQL.
 - Core : Data Structures and Algorithms, OOPS, DBMS.
