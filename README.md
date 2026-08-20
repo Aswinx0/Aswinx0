@@ -12,9 +12,7 @@ I'm a passionate and creative software developer who enjoys building reliable an
 - Core : Data Structures and Algorithms, OOPS, DBMS.
 - Tools : Git, GitHub, VS code, Power BI, Excel.
 
-## 📚 My Coding Profile
-- Leetcode https://leetcode.com/u/Aswin_rajr
-- Codeforces https://codeforces.com/profile/aswinx0
+
 
 
 Feel free to connect and explore my work. Let's collaborate and build amazing things together!
