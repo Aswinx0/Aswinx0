@@ -1,23 +1,19 @@
-## Hi there 👋
-I'm a passionate and creative software developer who enjoys building reliable and scalable applications. I focus on writing clean, efficient code and creating solutions that are both useful and easy to maintain. My goal is to develop software that makes a real difference in users’ lives.
+I'm a software developer passionate about building practical, scalable, and reliable applications. I enjoy solving problems, exploring new technologies, and turning ideas into solutions that create real value. My interests span full-stack development, backend engineering, and AI/ML, where I enjoy working on projects involving intelligent systems, automation, and data-driven applications.
 
-## 🛠️ Technologies and Tools
+I believe in writing clean, maintainable code, continuously learning, and building products that solve real-world problems.
 
-- Programming Languages : C, C++, SQL, Python, Java.
-- Web & Mobile Technologies : HTML, CSS, JavaScript, React.js, AngularJS, REST API.
-- Backend & Frameworks: Spring Boot, Firebase.
-- AI / Machine Learning Frameworks: TensorFlow, LLMs, RAG, vector database.
-- Cloud & DevOps: AWS.
-- Databases : MySQL.
-- Core : Data Structures and Algorithms, OOPS, DBMS.
-- Tools : Git, GitHub, VS code, Power BI, Excel.
+## 🛠️ Technologies & Tools
 
+- **Programming Languages:** C, C++, Python, Java, SQL
+- **Frontend Development:** HTML, CSS, JavaScript, React.js, AngularJS
+- **Backend & Frameworks:** Node.js, Spring Boot, Firebase, REST APIs
+- **AI / Machine Learning:** TensorFlow, LLMs, RAG, Vector Databases
+- **Cloud & DevOps:** AWS, Git, GitHub
+- **Databases:** MySQL, MongoDB
+- **Core Concepts:** Data Structures & Algorithms, OOP, DBMS
+- **Tools:** VS Code, Power BI, Excel
 
-
-
-Feel free to connect and explore my work. Let's collaborate and build amazing things together!
-    
-
+Always eager to learn, build, and collaborate on meaningful projects. Feel free to explore my repositories or connect with me. Let's build something impactful!
 
 
    
