@@ -7,7 +7,7 @@ I believe in writing clean, maintainable code, continuously learning, and buildi
 - **Programming Languages:** C, C++, Python, Java, SQL
 - **Frontend Development:** HTML, CSS, JavaScript, React.js, AngularJS
 - **Backend & Frameworks:** Node.js, Spring Boot, Firebase, REST APIs
-- **AI / Machine Learning:** TensorFlow, LLMs, RAG, Vector Databases
+- **AI / Machine Learning:** TensorFlow, LLMs, RAG, Vector Databases, MCP
 - **Cloud & DevOps:** AWS, Git, GitHub
 - **Databases:** MySQL, MongoDB
 - **Core Concepts:** Data Structures & Algorithms, OOP, DBMS
